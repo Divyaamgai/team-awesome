@@ -1,0 +1,13 @@
+# FastAPI dependencies (from api.py)
+fastapi
+uvicorn[standard]
+
+# Streamlit dependencies (from streamlit_app.py)
+streamlit
+requests
+pandas
+Pillow
+opencv-python
+numpy
+google-genai
+python-dotenv
